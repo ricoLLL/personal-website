@@ -11,7 +11,7 @@
 | `teaching.html` | 助教经历、课程及研究指导经历 |
 | `cv.html` | 教育、经历、奖项、服务与技能的网页版 |
 | `styles.css` | 四个页面共用的颜色、字体、布局和手机样式 |
-| `assets/Lulin_Li_CV.pdf` | 提供的 CV 原件副本，网页的 CV 按钮指向这里 |
+| `assets/Lulin_Li_Nov_26(1).pdf` | 提供的 CV 原件副本，网页的 CV 按钮指向这里 |
 | `assets/favicon.svg` | 浏览器标签上的 L 图标 |
 | `assets/profile-placeholder.svg` | 首页右侧的照片占位图 |
 | `assets/papers/solar-renewable-energy-certificates.pdf` | SREC 论文全文，原始 43 页 PDF 的副本 |
