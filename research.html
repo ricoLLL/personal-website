@@ -3,55 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Working papers by Lulin Li on platform competition, electric vehicle subsidies, and solar renewable energy certificates.">
+  <meta name="description" content="Research by Lulin Li on electric vehicle subsidy design and economies of scale, solar energy policy, and platform competition.">
   <title>Research | Lulin Li</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
+  <!-- 四个页面共用同一组导航；aria-current 标记读者当前所在的页面。 -->
   <header class="site-header"><div class="header-inner">
     <a class="wordmark" href="index.html" aria-label="Lulin Li, home">Lulin Li<span>Economics</span></a>
     <nav aria-label="Main navigation"><a href="index.html">Home</a><a href="research.html" aria-current="page">Research</a><a href="teaching.html">Teaching</a><a href="cv.html">CV</a></nav>
   </div></header>
 
   <main id="main" class="container page-main">
-    <header class="page-heading"><p class="eyebrow">Industrial organization · Platform economics</p><h1>Research</h1><p class="page-intro">Competition, platforms, and energy policy.</p></header>
+    <header class="page-heading"><p class="eyebrow">Industrial organization · Environmental economics · Applied econometrics</p><h1>Research</h1><p class="page-intro">Subsidy design, energy policy, and platform competition.</p></header>
     <div class="section-layout">
       <aside class="section-label"><h2>Working papers</h2><p>Current research</p></aside>
       <div class="section-content">
-        <!-- Update titles, authors, and publication statuses from the latest manuscripts. -->
+        <!-- 标题、合作者和研究简介依据新版 CV；id 保留原值，已有页面内链接仍然有效。 -->
+        <article class="research-paper" id="electric-vehicles">
+          <p class="paper-status">Job market paper</p>
+          <h2>Subsidy Design and Economies of Scale in China’s Electric Vehicle Industry</h2>
+          <p class="authors">With Ling Huang</p>
+          <p class="research-topics">Purchase subsidies · Economies of scale · Electric vehicles</p>
+          <!-- details 可以展开和收起简介；open 让求职论文简介默认可见。 -->
+          <details class="paper-abstract" open>
+            <summary>Research summary</summary>
+            <p>This paper studies how purchase subsidy design affects sales, product availability, and production costs in China’s electric vehicle industry. We construct a panel of 186 battery-electric vehicle models and 301 model-year observations covering sedans and SUVs from 2022 through August 2024. We estimate nested-logit demand using instrumental variables, recover model-level marginal costs, and model pricing, entry, exit, and driving-range decisions.</p>
+            <p>In a 2022 counterfactual, removing the range-based purchase subsidy reduces sales of the modeled vehicles by 9.3% and raises average variable cost per vehicle by 1.5%. Replacing it with a flat grant at the same budget increases sales by 6.7% and lowers average variable cost per vehicle by 13.7%, primarily by shifting sales toward lower-cost models.</p>
+          </details>
+          <a class="text-link" href="mailto:lulin.li@uconn.edu?subject=Inquiry%20about%20your%20electric%20vehicle%20subsidies%20paper">Email about this paper</a>
+        </article>
+        <article class="research-paper" id="srec">
+          <p class="paper-status">Working paper</p>
+          <h2><a href="assets/papers/Solar_Renewable_Energy_Certificate_Markets%20(8).pdf">Solar Renewable Energy Certificates and the Electricity Generation Mix: The Role of Initial Policy Stringency</a></h2>
+          <p class="authors">With Shangyue Jiang and Ling Huang</p>
+          <p class="research-topics">Solar renewable energy certificates · Policy stringency · Electricity generation</p>
+          <details class="paper-abstract">
+            <summary>Research summary</summary>
+            <p>We use a panel of 7,703 utilities across 48 U.S. states from 2001–2023 and stacked event-study and difference-in-differences models to examine SREC adoption and the electricity generation mix. Adoption is associated with a 19.2 percentage point increase in solar generation share and a 12.2 percentage point decline in fossil-fuel share. Solar expansion develops over several years and is concentrated in states with middle and high initial requirements, with earlier growth in the high-requirement group. Estimated solar-share increases are 22.0 and 31.2 percentage points in the middle- and high-requirement groups, respectively, accompanied by similar declines in fossil-fuel shares. Evidence of substitution between solar and other clean sources is less consistent across specifications than the shift away from fossil fuels.</p>
+          </details>
+        </article>
         <article class="research-paper" id="platforms">
-          <p class="paper-status">Working paper <span aria-hidden="true">/</span> 01</p>
+          <p class="paper-status">Working paper</p>
           <h2><a href="assets/papers/platform-specialization-and-diversification.pdf">Platform Specialization and Diversification in Content-Creation Markets: Impacts on Network Effects and Competitive Strategies</a></h2>
           <p class="authors">Lulin Li</p>
           <p class="research-topics">Content-creation platforms · Network effects · Competition</p>
           <details class="paper-abstract">
-            <summary>Abstract</summary>
-            <p>This paper studies two-sided market competition in the context of content creating platforms, specifically TikTok and YouTube. We assume players interact with each other under a static game and that platforms’ strategies adapt to the intensity of competition among producers. Online short-video based content creation platforms such as TikTok and YouTube are fairly new and have newer implications for indirect (cross-side) network effects. We examines competition when users have preferences over two types of content and platforms can choose to specialize in one type of content or diversify into both. The study finds that platform strategies are significantly influenced by the level of competition among content producers. We consider two primary scenarios: one with an equal number of both types of producers, and another where one type of producers outnumber the other. For each scenario, we analyze how platforms respond to varying levels of competition intensity between producers. In environments with higher competitive intensity, one platform tends to diversify while the other specializes in the content type with more producers to avoid direct rivalry. Conversely, in low-intensity environments, platforms are more likely to adopt strategies akin to Hotelling’s model, positioning themselves at opposite extremes.</p>
-          </details>
-        </article>
-        <article class="research-paper" id="electric-vehicles">
-          <p class="paper-status">Working paper <span aria-hidden="true">/</span> 02</p>
-          <h2>The Dynamic Effects of Government Subsidies on Firm Behavior in China’s Electric Vehicle Market: A Theoretical and Empirical Analysis</h2>
-          <p class="authors">With Ling Huang</p>
-          <p class="research-topics">Government subsidies · Firm behavior · Electric vehicles</p>
-          <a class="text-link" href="mailto:lulin.li@uconn.edu?subject=Inquiry%20about%20your%20electric%20vehicle%20subsidies%20paper">Email about this paper <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="research-paper" id="srec">
-          <p class="paper-status">Working paper <span aria-hidden="true">/</span> 03</p>
-          <h2><a href="assets/papers/solar-renewable-energy-certificates.pdf">Solar Renewable Energy Certificates and the Electricity Generation Mix: The Role of Initial Policy Stringency</a></h2>
-          <p class="authors">With Shangyue Jiang and Ling Huang</p>
-          <p class="research-topics">Solar renewable energy certificates · Policy stringency · Electricity generation</p>
-          <details class="paper-abstract">
-            <summary>Abstract</summary>
-            <p>Solar renewable energy certificate (SREC) programs provide dedicated incentives for solar generation. We use annual utility-level data from 2001–2023 and stacked event-study and difference-in-differences models to examine how SREC adoption changes the electricity generation mix. Our difference-in-differences estimates indicate a 19.2 percentage point increase in solar generation share and a 12.2 percentage point decline in non-clean generation share. Solar-share gains develop gradually and are concentrated in states with middle and high initial requirements, with estimated increases of 22.0 and 31.2 percentage points, respectively. Both groups exhibit similar declines in non-clean generation share, while the high-requirement group shows a larger decline in non-solar clean share in later years. Evidence of this latter pattern is less consistent across specifications. These findings connect initial policy requirements to the timing and composition of generation responses.</p>
+            <summary>Research summary</summary>
+            <p>This paper develops a three-stage model of two-sided platform competition with endogenous content quality and portfolios, heterogeneous user preferences, and cross-side and same-side network effects. It compares producer allocations, user participation, subscription fees, and platform profits across nine strategy combinations. When producer types are equally represented, platforms specialize in different content types. With unequal producer populations, numerical profit comparisons show that stronger competition can make diversification the preferred response to a specialized rival. Producer imitation links competition to content quality: producing outside one’s specialty lowers quality and changes user demand and the profitability of platform strategies.</p>
           </details>
         </article>
       </div>
     </div>
     <div class="page-endnote"><p>For research inquiries, please contact <a href="mailto:lulin.li@uconn.edu">lulin.li@uconn.edu</a>.</p></div>
   </main>
-  <footer class="site-footer"><div class="container footer-inner"><p>Lulin Li <span aria-hidden="true">·</span> University of Connecticut</p><a href="assets/Lulin_Li_CV.pdf" target="_blank" rel="noopener">Curriculum vitae (PDF)<span class="sr-only"> (opens in a new tab)</span></a></div></footer>
+  <footer class="site-footer"><div class="container footer-inner"><p>Lulin Li <span aria-hidden="true">·</span> University of Connecticut</p><a href="assets/CV_Lulin_Li_Nov_26%20(1).pdf" target="_blank" rel="noopener">Curriculum vitae (PDF)<span class="sr-only"> (opens in a new tab)</span></a></div></footer>
 </body>
 </html>
